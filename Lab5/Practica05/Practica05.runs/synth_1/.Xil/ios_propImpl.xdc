@@ -1,0 +1,7 @@
+set_property SRC_FILE_INFO {cfile:{C:/Users/Hikar/OneDrive/Documents/UBA/taller sistemas digitales/Lab5/Practica05/Practica05.srcs/constrs_1/new/uart_led_pins_ArtyZ7.xdc} rfile:../../../Practica05.srcs/constrs_1/new/uart_led_pins_ArtyZ7.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:8 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN H16 [get_ports clk_pin]
+set_property src_info {type:XDC file:1 line:11 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN Y18 [get_ports rxd_pin]
+set_property src_info {type:XDC file:1 line:12 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN Y19 [get_ports txd_pin]

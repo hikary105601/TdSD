@@ -1,0 +1,199 @@
+{
+    "ltx_root": {
+        "version": 4,
+        "minor": 0,
+        "ltx_data": [
+            {
+                "name": "EDA_PROBESET",
+                "active": true,
+                "debug_cores": [
+                    {
+                        "type": "XSDB_V3",
+                        "name": "dbg_hub",
+                        "spec": "labtools_xsdbm_v3"
+                    },
+                    {
+                        "type": "ILA_V3",
+                        "name": "instance_ila",
+                        "spec": "labtools_ila_v6",
+                        "ipName": "ila",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 0,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "2091F00B5A3D58CAAC2D54DA0FA7DA5B",
+                        "pins": [
+                            {
+                                "name": "probe0",
+                                "id": 0,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "clk_pin_IBUF",
+                                        "isBus": false,
+                                        "parentNetId": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe1",
+                                "id": 1,
+                                "type": "DATA_TRIGGER",
+                                "direction": "IN",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "clk50",
+                                        "isBus": false,
+                                        "parentNetId": 1
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "VIO_V2",
+                        "name": "instance_vio",
+                        "spec": "labtools_vio_v3",
+                        "ipName": "vio",
+                        "core_location": {
+                            "user_chain": 1,
+                            "slave_index": 1,
+                            "bscan_switch_index": 0
+                        },
+                        "uuid": "AC6C51F79CFC5C1ABADBC1E95C09CE6C",
+                        "pins": [
+                            {
+                                "name": "probe_in0",
+                                "id": 2,
+                                "type": "DATA",
+                                "direction": "IN",
+                                "isVector": true,
+                                "leftIndex": 0,
+                                "rightIndex": 3,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "leds_vio",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "leds_vio[3]"
+                                            },
+                                            {
+                                                "name": "leds_vio[2]"
+                                            },
+                                            {
+                                                "name": "leds_vio[1]"
+                                            },
+                                            {
+                                                "name": "leds_vio[0]"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out0",
+                                "id": 3,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 0,
+                                "nets": [
+                                    {
+                                        "name": "btn_vio",
+                                        "isBus": false
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "probe_out1",
+                                "id": 4,
+                                "type": "DATA",
+                                "direction": "OUT",
+                                "isVector": false,
+                                "leftIndex": 0,
+                                "rightIndex": 0,
+                                "portIndex": 1,
+                                "nets": [
+                                    {
+                                        "name": "rst_vio",
+                                        "isBus": false
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "parent_nets": [
+                    {
+                        "id": 0,
+                        "name": "clk_pin_IBUF",
+                        "state_reg": [
+                            {
+                                "name": "instance_ila/U0/ila_core_inst/u_ila_regs/MU_SRL[0].mu_srl_reg/current_state_reg[0]",
+                                "states": [
+                                    {
+                                        "name": "REG",
+                                        "val": "0010"
+                                    },
+                                    {
+                                        "name": "P2S",
+                                        "val": "0100"
+                                    },
+                                    {
+                                        "name": "IDLE",
+                                        "val": "0001"
+                                    },
+                                    {
+                                        "name": "S2P",
+                                        "val": "1000"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 1,
+                        "name": "clk0/inst/clk_out1",
+                        "state_reg": [
+                            {
+                                "name": "U0/uart_rx_i0/uart_rx_ctl_i0/FSM_sequential_state_reg[0]",
+                                "states": [
+                                    {
+                                        "name": "iSTATE",
+                                        "val": "01"
+                                    },
+                                    {
+                                        "name": "iSTATE0",
+                                        "val": "10"
+                                    },
+                                    {
+                                        "name": "iSTATE1",
+                                        "val": "00"
+                                    },
+                                    {
+                                        "name": "iSTATE2",
+                                        "val": "11"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

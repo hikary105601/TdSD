@@ -1,0 +1,5 @@
+Práctica 2
+
+Recursos usados luego de flatten
+LUT: 48 (aumentó en 8)
+FF: 49 (aumentó en 4)

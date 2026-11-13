@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Practica01.srcs/sources_1/imports/Lab1/lab1.vhd" \
+"../../../../Practica01.srcs/sim_1/imports/Lab1/lab1_tb.vhd" \
+
+# Do not sort compile order
+nosort
