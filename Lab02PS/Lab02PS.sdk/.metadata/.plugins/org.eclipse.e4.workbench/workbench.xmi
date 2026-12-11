@@ -3,7 +3,7 @@
   <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;workbench>&#xD;&#xA;&lt;mruList>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.xilinx.sdk.sw.MSSEditor&quot; name=&quot;system.mss&quot; tooltip=&quot;standalone_bsp_0/system.mss&quot;>&#xD;&#xA;&lt;persistable path=&quot;/standalone_bsp_0/system.mss&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.xilinx.sdk.hw.ui.HwSpecXMLEditor&quot; name=&quot;system.hdf&quot; tooltip=&quot;system_wrapper_hw_platform_1/system.hdf&quot;>&#xD;&#xA;&lt;persistable path=&quot;/system_wrapper_hw_platform_1/system.hdf&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;org.eclipse.cdt.ui.editor.CEditor&quot; name=&quot;memorytest.c&quot; tooltip=&quot;mem_test/src/memorytest.c&quot;>&#xD;&#xA;&lt;persistable path=&quot;/mem_test/src/memorytest.c&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.xilinx.sdk.sw.MSSEditor&quot; name=&quot;system.mss&quot; tooltip=&quot;mem_test_bsp/system.mss&quot;>&#xD;&#xA;&lt;persistable path=&quot;/mem_test_bsp/system.mss&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;file factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; id=&quot;com.xilinx.sdk.hw.ui.HwSpecXMLEditor&quot; name=&quot;system.hdf&quot; tooltip=&quot;system_wrapper_hw_platform_0/system.hdf&quot;>&#xD;&#xA;&lt;persistable path=&quot;/system_wrapper_hw_platform_0/system.hdf&quot;/>&#xD;&#xA;&lt;/file>&#xD;&#xA;&lt;/mruList>&#xD;&#xA;&lt;/workbench>"/>
   <tags>activeSchemeId:org.eclipse.ui.defaultAcceleratorConfiguration</tags>
   <tags>ModelMigrationProcessor.001</tags>
-  <children xsi:type="basic:TrimmedWindow" xmi:id="_A3A3QvDHEfGC366ui4Y0_w" elementId="IDEWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_CHqm0fDHEfGC366ui4Y0_w" x="210" y="20" width="1024" height="697">
+  <children xsi:type="basic:TrimmedWindow" xmi:id="_A3A3QvDHEfGC366ui4Y0_w" elementId="IDEWindow" contributorURI="platform:/plugin/org.eclipse.ui.workbench" selectedElement="_CHqm0fDHEfGC366ui4Y0_w" x="155" y="15" width="1024" height="697">
     <persistedState key="coolBarVisible" value="true"/>
     <persistedState key="perspectiveBarVisible" value="true"/>
     <persistedState key="isRestored" value="true"/>
@@ -65,18 +65,18 @@
           <tags>persp.newWizSC:com.xilinx.sdk.sw.ui.NewBspWizard</tags>
           <children xsi:type="basic:PartSashContainer" xmi:id="_ChcYwfDHEfGC366ui4Y0_w" selectedElement="_ChcYyvDHEfGC366ui4Y0_w" horizontal="true">
             <children xsi:type="basic:PartSashContainer" xmi:id="_ChcYwvDHEfGC366ui4Y0_w" containerData="2500" selectedElement="_ChcYw_DHEfGC366ui4Y0_w">
-              <children xsi:type="basic:PartStack" xmi:id="_ChcYw_DHEfGC366ui4Y0_w" elementId="topLeft" containerData="7500" selectedElement="_ChcYxPDHEfGC366ui4Y0_w">
+              <children xsi:type="basic:PartStack" xmi:id="_ChcYw_DHEfGC366ui4Y0_w" elementId="topLeft" containerData="5505" selectedElement="_ChcYxPDHEfGC366ui4Y0_w">
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYxPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.navigator.ProjectExplorer" ref="_ChJd0PDHEfGC366ui4Y0_w"/>
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYxfDHEfGC366ui4Y0_w" elementId="org.eclipse.cdt.ui.CView" toBeRendered="false" ref="_ChNIMPDHEfGC366ui4Y0_w"/>
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYxvDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.ResourceNavigator" toBeRendered="false" ref="_ChNIMfDHEfGC366ui4Y0_w"/>
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYx_DHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.BookmarkView" toBeRendered="false" ref="_ChNvQPDHEfGC366ui4Y0_w"/>
               </children>
-              <children xsi:type="basic:PartStack" xmi:id="_ChcYyPDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.targetmanager.ui.TargetManagementViewMStack" containerData="2500" selectedElement="_ChcYyfDHEfGC366ui4Y0_w">
+              <children xsi:type="basic:PartStack" xmi:id="_ChcYyPDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.targetmanager.ui.TargetManagementViewMStack" containerData="4495" selectedElement="_ChcYyfDHEfGC366ui4Y0_w">
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYyfDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.targetmanager.ui.TargetManagementView" ref="_ChYuYPDHEfGC366ui4Y0_w"/>
               </children>
             </children>
             <children xsi:type="basic:PartSashContainer" xmi:id="_ChcYyvDHEfGC366ui4Y0_w" containerData="7500" selectedElement="_ChcY0fDHEfGC366ui4Y0_w">
-              <children xsi:type="basic:PartSashContainer" xmi:id="_ChcYy_DHEfGC366ui4Y0_w" containerData="5697" selectedElement="_ChcYzPDHEfGC366ui4Y0_w" horizontal="true">
+              <children xsi:type="basic:PartSashContainer" xmi:id="_ChcYy_DHEfGC366ui4Y0_w" containerData="5436" selectedElement="_ChcYzPDHEfGC366ui4Y0_w" horizontal="true">
                 <children xsi:type="advanced:Placeholder" xmi:id="_ChcYzPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.editorss" containerData="7500" ref="_Cg9QkPDHEfGC366ui4Y0_w"/>
                 <children xsi:type="basic:PartStack" xmi:id="_ChcYzfDHEfGC366ui4Y0_w" elementId="topRight" containerData="2500" selectedElement="_ChcYzvDHEfGC366ui4Y0_w">
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcYzvDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.ContentOutline" ref="_ChQykPDHEfGC366ui4Y0_w"/>
@@ -84,8 +84,8 @@
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY0PDHEfGC366ui4Y0_w" elementId="org.eclipse.cdt.make.ui.views.MakeView" ref="_ChbKoPDHEfGC366ui4Y0_w"/>
                 </children>
               </children>
-              <children xsi:type="basic:PartSashContainer" xmi:id="_ChcY0fDHEfGC366ui4Y0_w" containerData="4303" selectedElement="_ChcY0vDHEfGC366ui4Y0_w" horizontal="true">
-                <children xsi:type="basic:PartStack" xmi:id="_ChcY0vDHEfGC366ui4Y0_w" elementId="bottom" containerData="6275" selectedElement="_ChcY1fDHEfGC366ui4Y0_w">
+              <children xsi:type="basic:PartSashContainer" xmi:id="_ChcY0fDHEfGC366ui4Y0_w" containerData="4564" selectedElement="_ChcY0vDHEfGC366ui4Y0_w" horizontal="true">
+                <children xsi:type="basic:PartStack" xmi:id="_ChcY0vDHEfGC366ui4Y0_w" elementId="bottom" containerData="4673" selectedElement="_ChcY1fDHEfGC366ui4Y0_w">
                   <tags>active</tags>
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY0_DHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.ProblemView" ref="_ChNvQfDHEfGC366ui4Y0_w"/>
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY1PDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.TaskList" ref="_ChOWUPDHEfGC366ui4Y0_w"/>
@@ -93,8 +93,10 @@
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY1vDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.views.PropertySheet" ref="_ChQLgPDHEfGC366ui4Y0_w"/>
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY1_DHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.terminal.sdkterminal" ref="_ChZVcPDHEfGC366ui4Y0_w"/>
                 </children>
-                <children xsi:type="basic:PartStack" xmi:id="_ChcY2PDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.logger.SdkLogViewMStack" containerData="3725" selectedElement="_ChcY2fDHEfGC366ui4Y0_w">
+                <children xsi:type="basic:PartStack" xmi:id="_ChcY2PDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.logger.SdkLogViewMStack" containerData="5327" selectedElement="_2I8-gfI5EfGWgbicB1ngjQ">
+                  <tags>Xilinx</tags>
                   <children xsi:type="advanced:Placeholder" xmi:id="_ChcY2fDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.logger.SdkLogView" ref="_ChW5MPDHEfGC366ui4Y0_w"/>
+                  <children xsi:type="advanced:Placeholder" xmi:id="_2I8-gfI5EfGWgbicB1ngjQ" elementId="com.xilinx.sdk.targetmanager.ui.xsdb.XSDBConsoleView" ref="_2I8-gPI5EfGWgbicB1ngjQ"/>
                 </children>
               </children>
             </children>
@@ -131,21 +133,9 @@
       <tags>categoryTag:Help</tags>
     </sharedElements>
     <sharedElements xsi:type="advanced:Area" xmi:id="_Cg9QkPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.editorss" selectedElement="_Cg9QkfDHEfGC366ui4Y0_w">
-      <children xsi:type="basic:PartStack" xmi:id="_Cg9QkfDHEfGC366ui4Y0_w" elementId="org.eclipse.e4.primaryDataStack" selectedElement="_hFuVQPDZEfGQzItWpjmtXA">
+      <children xsi:type="basic:PartStack" xmi:id="_Cg9QkfDHEfGC366ui4Y0_w" elementId="org.eclipse.e4.primaryDataStack">
         <tags>org.eclipse.e4.primaryDataStack</tags>
         <tags>EditorStack</tags>
-        <children xsi:type="basic:Part" xmi:id="_RS7K4PDZEfGQzItWpjmtXA" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="system.hdf" iconURI="platform:/plugin/com.xilinx.sdk.hw/icons/hwspec_file_icon.png" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;com.xilinx.sdk.hw.ui.HwSpecXMLEditor&quot; name=&quot;system.hdf&quot; partName=&quot;system.hdf&quot; title=&quot;system.hdf&quot; tooltip=&quot;system_wrapper_hw_platform_1/system.hdf&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/system_wrapper_hw_platform_1/system.hdf&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>com.xilinx.sdk.hw.ui.HwSpecXMLEditor</tags>
-          <tags>removeOnHide</tags>
-        </children>
-        <children xsi:type="basic:Part" xmi:id="_hFuVQPDZEfGQzItWpjmtXA" elementId="org.eclipse.e4.ui.compatibility.editor" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityEditor" label="system.mss" iconURI="platform:/plugin/com.xilinx.sdk.sw.ui/icons/16x16/mss_file_icon.png" closeable="true">
-          <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editor id=&quot;com.xilinx.sdk.sw.MSSEditor&quot; name=&quot;system.mss&quot; partName=&quot;system.mss&quot; title=&quot;system.mss&quot; tooltip=&quot;standalone_bsp_0/system.mss&quot;>&#xD;&#xA;&lt;input factoryID=&quot;org.eclipse.ui.part.FileEditorInputFactory&quot; path=&quot;/standalone_bsp_0/system.mss&quot;/>&#xD;&#xA;&lt;/editor>"/>
-          <tags>Editor</tags>
-          <tags>com.xilinx.sdk.sw.MSSEditor</tags>
-          <tags>removeOnHide</tags>
-        </children>
       </children>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_ChJd0PDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.navigator.ProjectExplorer" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Project Explorer" iconURI="platform:/plugin/org.eclipse.ui.navigator.resources/icons/full/eview16/resource_persp.gif" tooltip="" closeable="true">
@@ -250,7 +240,7 @@
         <tags>ViewMenu</tags>
         <tags>menuContribution:menu</tags>
       </menus>
-      <toolbar xmi:id="_DcHRQfDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.logger.SdkLogView"/>
+      <toolbar xmi:id="_DcHRQfDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.logger.SdkLogView" visible="false"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_ChYuYPDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.targetmanager.ui.TargetManagementView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Target Connections" iconURI="platform:/plugin/com.xilinx.sdk.targetmanager.ui/icons/target-mgmt-view.gif" tooltip="" closeable="true">
       <persistedState key="originalCompatibilityViewClass" value="com.xilinx.sdk.targetmanager.ui.TargetManagement"/>
@@ -288,6 +278,130 @@
       <tags>View</tags>
       <tags>categoryTag:Make</tags>
     </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_2I8-gPI5EfGWgbicB1ngjQ" elementId="com.xilinx.sdk.targetmanager.ui.xsdb.XSDBConsoleView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="XSCT Console" iconURI="platform:/plugin/com.xilinx.sdk.targetmanager.ui/icons/xsdbconsole_icon.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="com.xilinx.sdk.targetmanager.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="com.xilinx.sdk.targetmanager.ui.xsdb.XSDBConsoleView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Xilinx</tags>
+      <menus xmi:id="_2JTj0PI5EfGWgbicB1ngjQ" elementId="com.xilinx.sdk.targetmanager.ui.xsdb.XSDBConsoleView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_2JUK4PI5EfGWgbicB1ngjQ" elementId="com.xilinx.sdk.targetmanager.ui.xsdb.XSDBConsoleView"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dPwb0PVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.DebugView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Debug" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/debug_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.launch.LaunchView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+      <menus xmi:id="_dRkZsPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.DebugView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_dRkZsfVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.DebugView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dPxp8PVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.VariableView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Variables" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/variable_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.variables.VariablesView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+      <menus xmi:id="_dY6X0PVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.VariableView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_dY6X0fVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.VariableView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dPyRAPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.BreakpointView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Breakpoints" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/breakpoint_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.breakpoints.BreakpointsView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+      <menus xmi:id="_qrMGMPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.BreakpointView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_qrMGMfVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.BreakpointView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dPyRAfVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.ExpressionView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Expressions" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/watchlist_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.expression.ExpressionView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dPy4EPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.RegisterView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Registers" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/register_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.registers.RegistersView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP4-sPVkEfGJDOzmLm4x4A" elementId="com.xilinx.sdk.targetmanager.ui.qemu.QEMUConsoleView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Emulation Console" iconURI="platform:/plugin/com.xilinx.sdk.targetmanager.ui/icons/xsdbconsole_icon.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="com.xilinx.sdk.targetmanager.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="com.xilinx.sdk.targetmanager.ui.qemu.QEMUConsoleView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Xilinx</tags>
+      <menus xmi:id="_dlGZsPVkEfGJDOzmLm4x4A" elementId="com.xilinx.sdk.targetmanager.ui.qemu.QEMUConsoleView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_dlGZsfVkEfGJDOzmLm4x4A" elementId="com.xilinx.sdk.targetmanager.ui.qemu.QEMUConsoleView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP7a8PVkEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.debug.ui.SignalsView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Signals" iconURI="platform:/plugin/org.eclipse.cdt.debug.ui/icons/view16/signals_view.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.debug.internal.ui.views.signals.FlexibleSignalsView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP8CAPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.ModuleView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Modules" iconURI="platform:/plugin/org.eclipse.debug.ui/icons/full/eview16/module_view.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.debug.internal.ui.views.modules.ModulesView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+      <menus xmi:id="_6K25MPVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.ModuleView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_6K25MfVkEfGJDOzmLm4x4A" elementId="org.eclipse.debug.ui.ModuleView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP9QIPVkEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.debug.ui.executablesView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Executables" iconURI="platform:/plugin/org.eclipse.cdt.debug.ui/icons/obj16/exec_view_obj.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.debug.internal.ui.views.executables.ExecutablesView"/>
+      <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;view/>"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+      <menus xmi:id="_BHlawPVlEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.debug.ui.executablesView">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+      </menus>
+      <toolbar xmi:id="_BHlawfVlEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.debug.ui.executablesView" visible="false"/>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP93MPVkEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.dsf.gdb.ui.tracecontrol.view" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Trace Control" iconURI="platform:/plugin/org.eclipse.cdt.dsf.gdb.ui/icons/full/view16/tracecontrol_view.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.dsf.gdb.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.dsf.gdb.internal.ui.tracepoints.TraceControlView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP-eQPVkEfGJDOzmLm4x4A" elementId="org.eclipse.cdt.dsf.debug.ui.disassembly.view" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Disassembly" iconURI="platform:/plugin/org.eclipse.cdt.dsf.ui/icons/disassembly.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.cdt.dsf.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.cdt.dsf.debug.internal.ui.disassembly.DisassemblyView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP_FUPVkEfGJDOzmLm4x4A" elementId="org.eclipse.tcf.TraceView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="TCF Trace" iconURI="platform:/plugin/org.eclipse.tcf.debug.ui/icons/tcf.gif" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.tcf.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.tcf.internal.debug.ui.trace.TraceView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
+    <sharedElements xsi:type="basic:Part" xmi:id="_dP_FUfVkEfGJDOzmLm4x4A" elementId="org.eclipse.tcf.ProfilerView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="TCF Profiler" iconURI="platform:/plugin/org.eclipse.tcf.debug.ui/icons/profiler.png" tooltip="" closeable="true">
+      <persistedState key="originalCompatibilityViewBundle" value="org.eclipse.tcf.debug.ui"/>
+      <persistedState key="originalCompatibilityViewClass" value="org.eclipse.tcf.internal.debug.ui.profiler.ProfilerView"/>
+      <tags>View</tags>
+      <tags>categoryTag:Debug</tags>
+    </sharedElements>
     <trimBars xmi:id="_A3BeUPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.main.toolbar" contributorURI="platform:/plugin/org.eclipse.ui.workbench">
       <children xsi:type="menu:ToolBar" xmi:id="_CLog0PDHEfGC366ui4Y0_w" elementId="group.file" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -295,7 +409,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_CLqWAPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_Dso7YPDZEfGQzItWpjmtXA" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_A4GcafDHEfGC366ui4Y0_w"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_rGcpYPVlEfGOl-4YopOnFg" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="Print" command="_A4GcafDHEfGC366ui4Y0_w"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_CLqWAfDHEfGC366ui4Y0_w" elementId="additions" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -319,7 +433,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_CLq9EPDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_DswQIPDZEfGQzItWpjmtXA" elementId="org.eclipse.ui.window.pinEditor" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_A4EAKfDHEfGC366ui4Y0_w"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_rGjXEPVlEfGOl-4YopOnFg" elementId="org.eclipse.ui.window.pinEditor" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="Pin Editor" type="Check" command="_A4EAKfDHEfGC366ui4Y0_w"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_CLq9EfDHEfGC366ui4Y0_w" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -359,7 +473,7 @@
         <tags>Draggable</tags>
       </children>
     </trimBars>
-    <trimBars xmi:id="_A3BeU_DHEfGC366ui4Y0_w" elementId="org.eclipse.ui.trim.vertical2" contributorURI="platform:/plugin/org.eclipse.ui.workbench" side="Right"/>
+    <trimBars xmi:id="_A3BeU_DHEfGC366ui4Y0_w" elementId="org.eclipse.ui.trim.vertical2" contributorURI="platform:/plugin/org.eclipse.ui.workbench" toBeRendered="false" side="Right"/>
   </children>
   <bindingTables xmi:id="_A3BeVPDHEfGC366ui4Y0_w" contributorURI="platform:/plugin/org.eclipse.ui.workbench" bindingContext="_A3BeVfDHEfGC366ui4Y0_w">
     <bindings xmi:id="_A5FT1PDHEfGC366ui4Y0_w" keySequence="CTRL+Y" command="_A4I4uPDHEfGC366ui4Y0_w"/>
@@ -2213,10 +2327,20 @@
   </addons>
   <addons xmi:id="_A3BeYvDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_A3NrkPDHEfGC366ui4Y0_w" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_DFQLQfDZEfGQzItWpjmtXA" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_qf2jcfVlEfGOl-4YopOnFg" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide.application" contributionURI="bundleclass://org.eclipse.ui.ide.application/org.eclipse.ui.internal.ide.application.addons.ModelCleanupAddon"/>
   <addons xmi:id="_A6clwPDHEfGC366ui4Y0_w" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
   <addons xmi:id="_DFolwPDZEfGQzItWpjmtXA" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_WlNmMfHREfGOJbGcwj8RKg" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_YtUjwPI1EfGWgbicB1ngjQ" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_wzQXcfKBEfGjjYleMahNoA" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_MOUAkPKREfGhXsNKfQZ-eQ" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_2G9AgfKTEfG0cLmHxPpizA" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_XaOQoPKXEfGQadsO8rLI1Q" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_nNjfIfKaEfGfprfbME505Q" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_jRuGoPVWEfGJDOzmLm4x4A" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_HM82gPVlEfGWgLTd1KIupQ" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
+  <addons xmi:id="_qgQMEPVlEfGOl-4YopOnFg" elementId="com.xilinx.sdk.targetmanager.ui.addon.view" contributionURI="bundleclass://com.xilinx.sdk.targetmanager.ui/com.xilinx.sdk.targetmanager.ui.ViewVisibilityAdapterAddon"/>
   <categories xmi:id="_A32kwPDHEfGC366ui4Y0_w" elementId="org.eclipse.team.ui.category.team" name="Team" description="Actions that apply when working with a Team"/>
   <categories xmi:id="_A33L0PDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.category.views" name="Views" description="Commands for opening views"/>
   <categories xmi:id="_A33L0fDHEfGC366ui4Y0_w" elementId="org.eclipse.ui.category.edit" name="Edit"/>

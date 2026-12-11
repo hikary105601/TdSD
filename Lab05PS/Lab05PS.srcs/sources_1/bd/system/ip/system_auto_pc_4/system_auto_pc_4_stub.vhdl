@@ -1,10 +1,10 @@
 -- Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
--- Date        : Sat Dec  5 18:41:46 2026
+-- Date        : Fri Dec 11 14:08:03 2026
 -- Host        : LAPTOP-85G4EUI1 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab03PS/Lab03PS.srcs/sources_1/bd/system/ip/system_auto_pc_4/system_auto_pc_4_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top system_auto_pc_4 -prefix
+--               system_auto_pc_4_ system_auto_pc_4_stub.vhdl
 -- Design      : system_auto_pc_4
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z010clg400-1

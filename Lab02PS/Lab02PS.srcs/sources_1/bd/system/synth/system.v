@@ -1,7 +1,7 @@
 //Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
-//Date        : Sat Dec  5 15:16:55 2026
+//Date        : Fri Dec 11 09:54:52 2026
 //Host        : LAPTOP-85G4EUI1 running 64-bit major release  (build 9200)
 //Command     : generate_target system.bd
 //Design      : system
@@ -710,7 +710,7 @@ module s00_couplers_imp_11SE3QO
         .s_axi_wvalid(s00_couplers_to_auto_pc_WVALID));
 endmodule
 
-(* CORE_GENERATION_INFO = "system,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=system,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=12,numReposBlks=7,numNonXlnxBlks=0,numHierBlks=5,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=1,da_board_cnt=2,da_ps7_cnt=1,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "system.hwdef" *) 
+(* CORE_GENERATION_INFO = "system,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=system,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=13,numReposBlks=8,numNonXlnxBlks=0,numHierBlks=5,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=1,da_board_cnt=2,da_clkrst_cnt=1,da_ps7_cnt=1,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "system.hwdef" *) 
 module system
    (DDR_addr,
     DDR_ba,
@@ -732,12 +732,7 @@ module system
     FIXED_IO_mio,
     FIXED_IO_ps_clk,
     FIXED_IO_ps_porb,
-    FIXED_IO_ps_srstb,
-    buttons_tri_i,
-    leds_tri_i,
-    leds_tri_o,
-    leds_tri_t,
-    switches_tri_i);
+    FIXED_IO_ps_srstb);
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR ADDR" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME DDR, AXI_ARBITRATION_SCHEME TDM, BURST_LENGTH 8, CAN_DEBUG false, CAS_LATENCY 11, CAS_WRITE_LATENCY 11, CS_ENABLED true, DATA_MASK_ENABLED true, DATA_WIDTH 8, MEMORY_TYPE COMPONENTS, MEM_ADDR_MAP ROW_COLUMN_BANK, SLOT Single, TIMEPERIOD_PS 1250" *) inout [14:0]DDR_addr;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR BA" *) inout [2:0]DDR_ba;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR CAS_N" *) inout DDR_cas_n;
@@ -759,17 +754,8 @@ module system
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_CLK" *) inout FIXED_IO_ps_clk;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_PORB" *) inout FIXED_IO_ps_porb;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB" *) inout FIXED_IO_ps_srstb;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 buttons " *) input [3:0]buttons_tri_i;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 leds TRI_I" *) input [3:0]leds_tri_i;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 leds " *) output [3:0]leds_tri_o;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 leds TRI_T" *) output [3:0]leds_tri_t;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 switches " *) input [1:0]switches_tri_i;
 
-  wire [3:0]Leds_GPIO_TRI_I;
-  wire [3:0]Leds_GPIO_TRI_O;
-  wire [3:0]Leds_GPIO_TRI_T;
-  wire [1:0]Switches_GPIO_TRI_I;
-  wire [3:0]buttons_GPIO_TRI_I;
+  wire [5:0]Leds_gpio_io_o;
   wire [14:0]processing_system7_0_DDR_ADDR;
   wire [2:0]processing_system7_0_DDR_BA;
   wire processing_system7_0_DDR_CAS_N;
@@ -883,16 +869,11 @@ module system
   wire [3:0]ps7_0_axi_periph_M02_AXI_WSTRB;
   wire ps7_0_axi_periph_M02_AXI_WVALID;
   wire [0:0]rst_ps7_0_100M_peripheral_aresetn;
+  wire [1:0]vio_0_probe_out0;
+  wire [3:0]vio_0_probe_out1;
 
-  assign Leds_GPIO_TRI_I = leds_tri_i[3:0];
-  assign Switches_GPIO_TRI_I = switches_tri_i[1:0];
-  assign buttons_GPIO_TRI_I = buttons_tri_i[3:0];
-  assign leds_tri_o[3:0] = Leds_GPIO_TRI_O;
-  assign leds_tri_t[3:0] = Leds_GPIO_TRI_T;
   system_axi_gpio_0_2 Leds
-       (.gpio_io_i(Leds_GPIO_TRI_I),
-        .gpio_io_o(Leds_GPIO_TRI_O),
-        .gpio_io_t(Leds_GPIO_TRI_T),
+       (.gpio_io_o(Leds_gpio_io_o),
         .s_axi_aclk(processing_system7_0_FCLK_CLK0),
         .s_axi_araddr(ps7_0_axi_periph_M02_AXI_ARADDR[8:0]),
         .s_axi_aresetn(rst_ps7_0_100M_peripheral_aresetn),
@@ -913,7 +894,7 @@ module system
         .s_axi_wstrb(ps7_0_axi_periph_M02_AXI_WSTRB),
         .s_axi_wvalid(ps7_0_axi_periph_M02_AXI_WVALID));
   system_axi_gpio_0_0 Switches
-       (.gpio_io_i(Switches_GPIO_TRI_I),
+       (.gpio_io_i(vio_0_probe_out0),
         .s_axi_aclk(processing_system7_0_FCLK_CLK0),
         .s_axi_araddr(ps7_0_axi_periph_M00_AXI_ARADDR[8:0]),
         .s_axi_aresetn(rst_ps7_0_100M_peripheral_aresetn),
@@ -934,7 +915,7 @@ module system
         .s_axi_wstrb(ps7_0_axi_periph_M00_AXI_WSTRB),
         .s_axi_wvalid(ps7_0_axi_periph_M00_AXI_WVALID));
   system_axi_gpio_0_1 buttons
-       (.gpio_io_i(buttons_GPIO_TRI_I),
+       (.gpio_io_i(vio_0_probe_out1),
         .s_axi_aclk(processing_system7_0_FCLK_CLK0),
         .s_axi_araddr(ps7_0_axi_periph_M01_AXI_ARADDR[8:0]),
         .s_axi_aresetn(rst_ps7_0_100M_peripheral_aresetn),
@@ -1124,6 +1105,11 @@ module system
         .mb_debug_sys_rst(1'b0),
         .peripheral_aresetn(rst_ps7_0_100M_peripheral_aresetn),
         .slowest_sync_clk(processing_system7_0_FCLK_CLK0));
+  system_vio_0_0 vio_0
+       (.clk(processing_system7_0_FCLK_CLK0),
+        .probe_in0(Leds_gpio_io_o),
+        .probe_out0(vio_0_probe_out0),
+        .probe_out1(vio_0_probe_out1));
 endmodule
 
 module system_ps7_0_axi_periph_0

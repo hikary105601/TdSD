@@ -1,10 +1,10 @@
 -- Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
--- Date        : Sat Dec  5 18:41:46 2026
+-- Date        : Fri Dec 11 11:23:41 2026
 -- Host        : LAPTOP-85G4EUI1 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim
---               c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab03PS/Lab03PS.srcs/sources_1/bd/system/ip/system_auto_pc_4/system_auto_pc_4_sim_netlist.vhdl
+-- Command     : write_vhdl -force -mode funcsim -rename_top system_auto_pc_4 -prefix
+--               system_auto_pc_4_ system_auto_pc_4_sim_netlist.vhdl
 -- Design      : system_auto_pc_4
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -143,8 +143,6 @@ entity system_auto_pc_4_axi_protocol_converter_v2_1_18_axi_protocol_converter is
   attribute C_TRANSLATION_MODE of system_auto_pc_4_axi_protocol_converter_v2_1_18_axi_protocol_converter : entity is 2;
   attribute DowngradeIPIdentifiedWarnings : string;
   attribute DowngradeIPIdentifiedWarnings of system_auto_pc_4_axi_protocol_converter_v2_1_18_axi_protocol_converter : entity is "yes";
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of system_auto_pc_4_axi_protocol_converter_v2_1_18_axi_protocol_converter : entity is "axi_protocol_converter_v2_1_18_axi_protocol_converter";
   attribute P_AXI3 : integer;
   attribute P_AXI3 of system_auto_pc_4_axi_protocol_converter_v2_1_18_axi_protocol_converter : entity is 1;
   attribute P_AXI4 : integer;

@@ -1,7 +1,7 @@
 //Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
-//Date        : Sat Dec  5 18:36:05 2026
+//Date        : Fri Dec 11 14:38:37 2026
 //Host        : LAPTOP-85G4EUI1 running 64-bit major release  (build 9200)
 //Command     : generate_target system_wrapper.bd
 //Design      : system_wrapper
@@ -32,9 +32,7 @@ module system_wrapper
     FIXED_IO_ps_porb,
     FIXED_IO_ps_srstb,
     LED_0,
-    buttons_tri_i,
-    leds_tri_io,
-    switches_tri_i);
+    leds_tri_io);
   inout [14:0]DDR_addr;
   inout [2:0]DDR_ba;
   inout DDR_cas_n;
@@ -57,9 +55,7 @@ module system_wrapper
   inout FIXED_IO_ps_porb;
   inout FIXED_IO_ps_srstb;
   output [3:0]LED_0;
-  input [3:0]buttons_tri_i;
   inout [3:0]leds_tri_io;
-  input [1:0]switches_tri_i;
 
   wire [14:0]DDR_addr;
   wire [2:0]DDR_ba;
@@ -83,7 +79,6 @@ module system_wrapper
   wire FIXED_IO_ps_porb;
   wire FIXED_IO_ps_srstb;
   wire [3:0]LED_0;
-  wire [3:0]buttons_tri_i;
   wire [0:0]leds_tri_i_0;
   wire [1:1]leds_tri_i_1;
   wire [2:2]leds_tri_i_2;
@@ -100,7 +95,6 @@ module system_wrapper
   wire [1:1]leds_tri_t_1;
   wire [2:2]leds_tri_t_2;
   wire [3:3]leds_tri_t_3;
-  wire [1:0]switches_tri_i;
 
   IOBUF leds_tri_iobuf_0
        (.I(leds_tri_o_0),
@@ -145,9 +139,7 @@ module system_wrapper
         .FIXED_IO_ps_porb(FIXED_IO_ps_porb),
         .FIXED_IO_ps_srstb(FIXED_IO_ps_srstb),
         .LED_0(LED_0),
-        .buttons_tri_i(buttons_tri_i),
         .leds_tri_i({leds_tri_i_3,leds_tri_i_2,leds_tri_i_1,leds_tri_i_0}),
         .leds_tri_o({leds_tri_o_3,leds_tri_o_2,leds_tri_o_1,leds_tri_o_0}),
-        .leds_tri_t({leds_tri_t_3,leds_tri_t_2,leds_tri_t_1,leds_tri_t_0}),
-        .switches_tri_i(switches_tri_i));
+        .leds_tri_t({leds_tri_t_3,leds_tri_t_2,leds_tri_t_1,leds_tri_t_0}));
 endmodule

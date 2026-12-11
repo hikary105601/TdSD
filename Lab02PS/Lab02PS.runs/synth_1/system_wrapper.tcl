@@ -48,6 +48,8 @@ set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDriv
 set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_axi_gpio_0_2/system_axi_gpio_0_2_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_axi_gpio_0_2/system_axi_gpio_0_2_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_axi_gpio_0_2/system_axi_gpio_0_2.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_vio_0_0/system_vio_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_vio_0_0/system_vio_0_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/ip/system_auto_pc_0/system_auto_pc_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.srcs/sources_1/bd/system/system_ooc.xdc]
 

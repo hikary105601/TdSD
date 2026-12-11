@@ -2,34 +2,39 @@
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 6.8.11  2018-08-07 bk=1.4403 VDI=40 GEI=35 GUI=JA:9.0 non-TLS-threadsafe
 #  -string -flagsOSRD
-preplace port switches -pg 1 -y 370 -defaultsOSRD
-preplace port DDR -pg 1 -y 60 -defaultsOSRD
-preplace port buttons -pg 1 -y 200 -defaultsOSRD
-preplace port leds -pg 1 -y -120 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -y 80 -defaultsOSRD
-preplace inst buttons -pg 1 -lvl 1 -y 200 -defaultsOSRD
-preplace inst Leds -pg 1 -lvl 3 -y -120 -defaultsOSRD
-preplace inst Switches -pg 1 -lvl 2 -y 230 -defaultsOSRD
-preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -y 170 -defaultsOSRD
-preplace inst rst_ps7_0_100M -pg 1 -lvl 2 -y -70 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 1 -y 40 -defaultsOSRD
-preplace netloc ps7_0_axi_periph_M02_AXI 1 2 2 1030 330 1330
-preplace netloc processing_system7_0_DDR 1 1 3 380J 30 980 0 1350
-preplace netloc processing_system7_0_M_AXI_GP0 1 1 2 340J 50 1010
-preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 0 3 -60 280 350 310 1000
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 1 350
-preplace netloc Leds_GPIO 1 3 1 N
-preplace netloc ps7_0_axi_periph_M01_AXI 1 0 4 -70 350 NJ 350 NJ 350 1340
-preplace netloc processing_system7_0_FIXED_IO 1 1 3 360J 40 1010 10 1330
-preplace netloc Switches_GPIO 1 2 2 980J 370 NJ
-preplace netloc buttons_GPIO 1 1 3 380J 150 990J 340 1360J
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 -60 -60 370 -170 1020
-preplace netloc ps7_0_axi_periph_M00_AXI 1 1 3 380J 360 NJ 360 1350
-levelinfo -pg 1 -90 140 810 1180 1380 -top -200 -bot 950
+preplace port switches -pg 1 -y 70 -defaultsOSRD
+preplace port DDR -pg 1 -y 460 -defaultsOSRD
+preplace port buttons -pg 1 -y 370 -defaultsOSRD
+preplace port leds -pg 1 -y 200 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -y 480 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 4 -y 280 -defaultsOSRD
+preplace inst buttons -pg 1 -lvl 3 -y 400 -defaultsOSRD
+preplace inst Leds -pg 1 -lvl 3 -y 230 -defaultsOSRD
+preplace inst Switches -pg 1 -lvl 3 -y 80 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -y 180 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -y 320 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -y 500 -defaultsOSRD
+preplace netloc processing_system7_0_DDR 1 1 4 NJ 460 770J 480 NJ 480 1340J
+preplace netloc ps7_0_axi_periph_M02_AXI 1 2 1 760
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 450
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 2 460 340 790
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 20 220 420
+preplace netloc Leds_GPIO 1 3 2 1070 200 NJ
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 1 770
+preplace netloc vio_0_probe_out0 1 3 2 NJ 90 1340
+preplace netloc vio_0_probe_out1 1 3 2 N 410 1340
+preplace netloc processing_system7_0_FIXED_IO 1 1 4 430J 490 NJ 490 NJ 490 1350J
+preplace netloc buttons_GPIO 1 3 2 1080J 370 NJ
+preplace netloc Switches_GPIO 1 3 2 NJ 70 NJ
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 10 210 440 20 780 310 1080
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 760
+preplace netloc Leds_gpio_io_o 1 3 1 1070
+levelinfo -pg 1 -10 220 610 930 1210 1370 -top 0 -bot 620
 "
 }
 {
    "da_axi4_cnt":"1",
    "da_board_cnt":"2",
+   "da_clkrst_cnt":"1",
    "da_ps7_cnt":"1"
 }

@@ -207,3 +207,1506 @@ con
 
 17:14:20 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
 17:14:33 INFO  : Disconnected from the channel tcfchan#1.
+21:01:39 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+21:01:43 INFO  : XSCT server has started successfully.
+21:01:43 INFO  : Successfully done setting XSCT server connection channel  
+21:01:44 INFO  : Successfully done setting SDK workspace  
+21:01:56 INFO  : Registering command handlers for SDK TCF services
+21:01:57 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+21:01:58 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+21:02:24 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:02:24 INFO  : 'fpga -state' command is executed.
+21:03:30 INFO  : Memory regions updated for context APU
+21:04:26 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:04:26 INFO  : 'fpga -state' command is executed.
+21:04:31 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:04:31 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:04:34 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:04:34 INFO  : 'jtag frequency' command is executed.
+21:04:34 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:04:34 INFO  : Context for 'APU' is selected.
+21:04:34 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:04:35 INFO  : 'configparams force-mem-access 1' command is executed.
+21:04:35 INFO  : Context for 'APU' is selected.
+21:04:35 INFO  : 'stop' command is executed.
+21:04:39 INFO  : 'ps7_init' command is executed.
+21:04:40 INFO  : 'ps7_post_config' command is executed.
+21:04:40 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:04:40 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+21:04:40 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:04:40 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:04:40 INFO  : 'configparams force-mem-access 0' command is executed.
+21:04:40 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:04:40 INFO  : Memory regions updated for context APU
+21:04:41 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:04:41 INFO  : 'con' command is executed.
+21:04:41 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+21:04:41 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+21:05:16 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:05:41 INFO  : Disconnected from the channel tcfchan#1.
+21:05:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:05:43 INFO  : 'fpga -state' command is executed.
+21:05:45 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:05:45 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:05:47 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:05:48 INFO  : 'jtag frequency' command is executed.
+21:05:48 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:05:48 INFO  : Context for 'APU' is selected.
+21:05:51 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:05:51 INFO  : 'configparams force-mem-access 1' command is executed.
+21:05:52 INFO  : Context for 'APU' is selected.
+21:05:52 INFO  : 'stop' command is executed.
+21:06:52 INFO  : 'ps7_init' command is executed.
+21:06:54 INFO  : 'ps7_post_config' command is executed.
+21:06:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:06:54 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+21:06:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:06:56 ERROR : Memory write error at 0x100000. Cannot flush CPU cache. APB AP transaction error, DAP status 0xF0000021
+21:06:56 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+----------------End of Script----------------
+
+21:07:59 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:07:59 INFO  : 'fpga -state' command is executed.
+21:08:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:08:47 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:08:50 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:08:50 INFO  : 'jtag frequency' command is executed.
+21:08:50 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:08:50 INFO  : Context for 'APU' is selected.
+21:08:50 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:08:50 INFO  : 'configparams force-mem-access 1' command is executed.
+21:08:50 INFO  : Context for 'APU' is selected.
+21:08:50 INFO  : 'stop' command is executed.
+21:08:55 INFO  : 'ps7_init' command is executed.
+21:08:55 INFO  : 'ps7_post_config' command is executed.
+21:08:55 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:08:55 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:08:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:09:42 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:09:42 INFO  : 'fpga -state' command is executed.
+21:09:44 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:09:44 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:09:46 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:09:46 INFO  : 'jtag frequency' command is executed.
+21:09:46 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:09:46 INFO  : Context for 'APU' is selected.
+21:09:46 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:09:46 INFO  : 'configparams force-mem-access 1' command is executed.
+21:09:46 INFO  : Context for 'APU' is selected.
+21:09:47 INFO  : 'stop' command is executed.
+21:09:51 INFO  : 'ps7_init' command is executed.
+21:09:52 INFO  : 'ps7_post_config' command is executed.
+21:09:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:09:52 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:09:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:11:08 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:11:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:11:47 INFO  : 'fpga -state' command is executed.
+21:11:49 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:11:49 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:11:51 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:11:51 INFO  : 'jtag frequency' command is executed.
+21:11:51 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:11:51 INFO  : Context for 'APU' is selected.
+21:11:51 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:11:51 INFO  : 'configparams force-mem-access 1' command is executed.
+21:11:52 INFO  : Context for 'APU' is selected.
+21:11:52 INFO  : 'stop' command is executed.
+21:11:57 INFO  : 'ps7_init' command is executed.
+21:11:57 INFO  : 'ps7_post_config' command is executed.
+21:11:57 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:11:57 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:11:57 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:12:50 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:13:23 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:13:23 INFO  : 'fpga -state' command is executed.
+21:14:28 INFO  : Memory regions updated for context APU
+21:18:13 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:18:31 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:18:55 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:18:55 INFO  : 'fpga -state' command is executed.
+21:19:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:19:48 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:19:50 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:19:50 INFO  : 'jtag frequency' command is executed.
+21:19:50 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:19:50 INFO  : Context for 'APU' is selected.
+21:19:50 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:19:50 INFO  : 'configparams force-mem-access 1' command is executed.
+21:19:51 INFO  : Context for 'APU' is selected.
+21:19:51 INFO  : 'stop' command is executed.
+21:19:56 INFO  : 'ps7_init' command is executed.
+21:19:56 INFO  : 'ps7_post_config' command is executed.
+21:19:56 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:19:56 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:19:56 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:21:21 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:21:22 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:21:23 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+21:21:42 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:21:42 INFO  : 'fpga -state' command is executed.
+21:21:42 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:21:42 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:21:44 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:21:44 INFO  : 'jtag frequency' command is executed.
+21:21:44 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:21:44 INFO  : Context for 'APU' is selected.
+21:21:44 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:21:44 INFO  : 'configparams force-mem-access 1' command is executed.
+21:21:44 INFO  : Context for 'APU' is selected.
+21:21:45 INFO  : 'stop' command is executed.
+21:21:49 INFO  : 'ps7_init' command is executed.
+21:21:50 INFO  : 'ps7_post_config' command is executed.
+21:21:50 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:21:50 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:21:50 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:22:37 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:22:49 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:22:49 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:22:50 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+21:23:19 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:23:19 INFO  : 'fpga -state' command is executed.
+21:23:19 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:23:20 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:23:22 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:23:22 INFO  : 'jtag frequency' command is executed.
+21:23:22 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:23:22 INFO  : Context for 'APU' is selected.
+21:23:22 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:23:22 INFO  : 'configparams force-mem-access 1' command is executed.
+21:23:22 INFO  : Context for 'APU' is selected.
+21:23:22 INFO  : 'stop' command is executed.
+21:23:27 INFO  : 'ps7_init' command is executed.
+21:23:27 INFO  : 'ps7_post_config' command is executed.
+21:23:27 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:23:27 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:23:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:23:37 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:23:44 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:23:45 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+21:23:46 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+21:24:08 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:24:08 INFO  : 'fpga -state' command is executed.
+21:24:08 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:24:08 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:24:10 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:24:10 INFO  : 'jtag frequency' command is executed.
+21:24:11 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:24:11 INFO  : Context for 'APU' is selected.
+21:24:11 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:24:11 INFO  : 'configparams force-mem-access 1' command is executed.
+21:24:11 INFO  : Context for 'APU' is selected.
+21:24:11 INFO  : 'stop' command is executed.
+21:24:16 INFO  : 'ps7_init' command is executed.
+21:24:16 INFO  : 'ps7_post_config' command is executed.
+21:24:16 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:24:16 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:24:16 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+21:25:04 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:25:45 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:25:45 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:25:46 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+21:26:16 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:26:16 INFO  : 'fpga -state' command is executed.
+21:26:16 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:26:16 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:26:18 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:26:18 INFO  : 'jtag frequency' command is executed.
+21:26:18 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:26:21 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+21:26:21 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+21:26:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:26:53 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:26:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:26:55 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+21:27:12 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:27:12 INFO  : 'fpga -state' command is executed.
+21:27:12 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:27:12 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:27:15 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:27:15 INFO  : 'jtag frequency' command is executed.
+21:27:15 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:27:18 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+21:27:18 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+21:28:29 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:28:51 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+21:28:51 INFO  : 'fpga -state' command is executed.
+21:28:51 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:28:51 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:28:54 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+21:28:54 INFO  : 'jtag frequency' command is executed.
+21:28:54 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:28:57 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+21:28:57 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+08:57:46 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+08:57:52 INFO  : XSCT server has started successfully.
+08:57:53 INFO  : Successfully done setting XSCT server connection channel  
+08:57:53 INFO  : Successfully done setting SDK workspace  
+08:58:24 INFO  : Registering command handlers for SDK TCF services
+08:58:24 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+08:58:26 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+09:24:39 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:24:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:24:48 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:24:49 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+09:26:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:26:50 INFO  : 'fpga -state' command is executed.
+09:26:50 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:26:50 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:26:59 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:26:59 INFO  : 'jtag frequency' command is executed.
+09:26:59 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:27:02 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+09:27:02 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:29:01 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:29:01 INFO  : 'fpga -state' command is executed.
+09:29:01 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:29:01 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:29:05 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:29:05 INFO  : 'jtag frequency' command is executed.
+09:29:05 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:29:08 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+09:29:08 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:33:44 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:33:44 INFO  : 'fpga -state' command is executed.
+09:33:45 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:33:45 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:33:48 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:33:48 INFO  : 'jtag frequency' command is executed.
+09:33:48 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:33:51 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+09:33:51 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:34:34 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:34:52 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:34:53 INFO  : 'fpga -state' command is executed.
+09:34:53 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:34:53 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:34:55 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:34:55 INFO  : 'jtag frequency' command is executed.
+09:34:55 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:34:59 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+09:34:59 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:35:29 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:35:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:36:22 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:36:22 INFO  : 'fpga -state' command is executed.
+09:36:22 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:36:22 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:36:24 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:36:24 INFO  : 'jtag frequency' command is executed.
+09:36:24 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:36:27 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2* xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4  xc7z010
+09:36:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:45:27 ERROR : (XSDB Server)Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+
+09:45:27 ERROR : (XSDB Server)Invalid target. Use "connect" command to connect to hw_server/TCF agent
+
+09:46:13 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:46:22 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+09:46:22 INFO  : 'fpga -state' command is executed.
+09:46:22 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:46:22 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:46:25 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+09:46:25 INFO  : 'jtag frequency' command is executed.
+09:46:25 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:46:28 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2  xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4* xc7z010
+09:46:28 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:48:30 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:48:38 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+09:48:38 INFO  : 'fpga -state' command is executed.
+09:48:38 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:48:38 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:48:41 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+09:48:41 INFO  : 'jtag frequency' command is executed.
+09:48:41 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:48:44 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (APB AP transaction error, DAP status 0x30000021)
+  2  xc7z010
+  3  DAP (APB AP transaction error, DAP status 0x30000021)
+  4* xc7z010
+09:48:44 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+09:50:57 ERROR : (XSDB Server)Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+
+09:52:22 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:01:00 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:01:05 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+10:01:05 INFO  : 'fpga -state' command is executed.
+10:01:05 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:01:05 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:01:08 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+10:01:08 INFO  : 'jtag frequency' command is executed.
+10:01:08 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:01:08 INFO  : Context for 'APU' is selected.
+10:01:08 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:01:08 INFO  : 'configparams force-mem-access 1' command is executed.
+10:01:08 INFO  : Context for 'APU' is selected.
+10:01:08 INFO  : 'stop' command is executed.
+10:01:13 INFO  : 'ps7_init' command is executed.
+10:01:13 INFO  : 'ps7_post_config' command is executed.
+10:01:13 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+10:01:13 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+10:01:13 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+10:01:14 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+10:01:14 INFO  : 'configparams force-mem-access 0' command is executed.
+10:01:14 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+10:01:14 INFO  : Memory regions updated for context APU
+10:01:14 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+10:01:14 INFO  : 'con' command is executed.
+10:01:14 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+10:01:14 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+10:02:04 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:02:04 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:02:05 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:09:45 INFO  : Disconnected from the channel tcfchan#4.
+18:04:32 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+18:04:40 INFO  : XSCT server has started successfully.
+18:04:41 INFO  : Successfully done setting XSCT server connection channel  
+18:04:52 INFO  : Successfully done setting SDK workspace  
+18:05:16 INFO  : Registering command handlers for SDK TCF services
+18:05:16 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+18:05:18 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+18:05:35 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:05:36 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:05:38 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+18:15:59 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+18:15:59 INFO  : 'fpga -state' command is executed.
+18:15:59 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:15:59 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:16:02 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+18:16:02 INFO  : 'jtag frequency' command is executed.
+18:16:02 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:16:05 ERROR : no targets found with "name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"". available targets:
+  1  DAP (AHB AP transaction error, DAP status 0x30000021)
+  2  xc7z010
+  4  DAP (APB AP transaction error, DAP status 0x30000021)
+  5* xc7z010
+     6  Legacy Debug Hub
+18:16:05 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+----------------End of Script----------------
+
+18:18:43 ERROR : (XSDB Server)invalid command name "tagets"
+
+18:19:27 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+18:19:27 INFO  : 'fpga -state' command is executed.
+18:19:27 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:19:27 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:19:31 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+18:19:31 INFO  : 'jtag frequency' command is executed.
+18:19:31 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:19:31 INFO  : Context for 'APU' is selected.
+18:19:32 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:19:32 INFO  : 'configparams force-mem-access 1' command is executed.
+18:19:32 INFO  : Context for 'APU' is selected.
+18:19:32 INFO  : 'stop' command is executed.
+18:19:33 ERROR : Memory read error at 0xF8000124. Invalid DAP IDCODE 00000000. Invalid DAP ACK value: 0
+18:19:33 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:20:21 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:20:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:20:50 INFO  : 'fpga -state' command is executed.
+18:20:56 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:20:56 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:20:58 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+18:20:58 INFO  : 'jtag frequency' command is executed.
+18:20:58 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:20:58 INFO  : Context for 'APU' is selected.
+18:20:58 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:20:58 INFO  : 'configparams force-mem-access 1' command is executed.
+18:20:58 INFO  : Context for 'APU' is selected.
+18:20:59 INFO  : 'stop' command is executed.
+18:20:59 ERROR : Memory write error at 0xF8000100. Invalid DAP IDCODE 00000000. Invalid DAP ACK value: 0
+18:20:59 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:21:55 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:22:00 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:22:07 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:22:09 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:22:11 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+18:22:26 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:22:26 INFO  : 'fpga -state' command is executed.
+18:22:26 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:22:26 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:22:29 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+18:22:29 INFO  : 'jtag frequency' command is executed.
+18:22:29 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:22:29 INFO  : Context for 'APU' is selected.
+18:22:29 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:22:29 INFO  : 'configparams force-mem-access 1' command is executed.
+18:22:30 INFO  : Context for 'APU' is selected.
+18:22:30 INFO  : 'stop' command is executed.
+18:22:30 ERROR : Memory read error at 0xF8000110. Cannot read DAP IDCODE. Cannot flush JTAG server queue. ftdi_write_data_submit failed: all fine
+18:22:30 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:23:14 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:23:15 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:23:16 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+18:24:07 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:24:13 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:24:13 INFO  : 'fpga -state' command is executed.
+18:24:13 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:24:13 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:24:17 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+18:24:17 INFO  : 'jtag frequency' command is executed.
+18:24:17 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:24:17 INFO  : Context for 'APU' is selected.
+18:24:17 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:24:17 INFO  : 'configparams force-mem-access 1' command is executed.
+18:24:17 INFO  : Context for 'APU' is selected.
+18:24:18 INFO  : 'stop' command is executed.
+18:24:18 ERROR : Invalid context
+18:24:18 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:37:53 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:37:57 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:37:57 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:37:58 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+18:38:20 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:38:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+18:38:25 INFO  : 'fpga -state' command is executed.
+18:38:25 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:38:25 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:38:29 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+18:38:29 INFO  : 'jtag frequency' command is executed.
+18:38:29 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:38:29 INFO  : Context for 'APU' is selected.
+18:38:29 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:38:29 INFO  : 'configparams force-mem-access 1' command is executed.
+18:38:29 INFO  : Context for 'APU' is selected.
+18:38:29 INFO  : 'stop' command is executed.
+18:38:31 ERROR : Memory write error at 0xF8000118. Cannot read DAP IDCODE. Cannot flush JTAG server queue. ftdi_write_data_submit failed: all fine
+18:38:31 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:40:15 ERROR : (XSDB Server)invalid command name "srt"
+
+18:42:20 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:42:35 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:42:40 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:42:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+18:42:42 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+18:42:58 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+18:42:58 INFO  : 'fpga -state' command is executed.
+18:42:58 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:42:58 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:43:01 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+18:43:01 INFO  : 'jtag frequency' command is executed.
+18:43:01 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:43:01 INFO  : Context for 'APU' is selected.
+18:43:01 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:43:01 INFO  : 'configparams force-mem-access 1' command is executed.
+18:43:01 INFO  : Context for 'APU' is selected.
+18:43:02 INFO  : 'stop' command is executed.
+18:43:02 ERROR : Invalid context
+18:43:02 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+18:45:33 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:45:37 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:46:52 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+18:46:52 INFO  : 'fpga -state' command is executed.
+18:46:52 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+18:46:53 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+18:46:55 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+18:46:55 INFO  : 'jtag frequency' command is executed.
+18:46:55 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+18:46:55 INFO  : Context for 'APU' is selected.
+18:46:55 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+18:46:55 INFO  : 'configparams force-mem-access 1' command is executed.
+18:46:56 INFO  : Context for 'APU' is selected.
+18:46:56 INFO  : 'stop' command is executed.
+18:46:56 ERROR : Invalid context
+18:46:56 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+19:54:52 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+19:54:56 INFO  : XSCT server has started successfully.
+19:54:56 INFO  : Successfully done setting XSCT server connection channel  
+19:54:57 INFO  : Successfully done setting SDK workspace  
+19:55:10 INFO  : Registering command handlers for SDK TCF services
+19:55:10 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+19:55:11 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+19:57:51 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796684270735,  Project:1796494905304
+19:57:51 INFO  : Project system_wrapper_hw_platform_1's source hardware specification located at C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf is now different from the local copy.
+		 The local copy will be replaced with the source specification and your workspace will be updated.
+20:02:23 INFO  : Copied contents of C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf into \system_wrapper_hw_platform_1\system.hdf.
+20:02:29 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+20:02:39 INFO  : 
+20:02:41 INFO  : Updating hardware inferred compiler options for TestApp.
+20:02:41 INFO  : Clearing existing target manager status.
+20:02:41 INFO  : Closing and re-opening the MSS file of ther project standalone_bsp_0
+20:02:43 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+20:02:49 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+20:10:33 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:10:33 INFO  : 'fpga -state' command is executed.
+20:10:33 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:10:33 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+20:10:35 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+20:10:35 INFO  : 'jtag frequency' command is executed.
+20:10:36 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+20:10:36 INFO  : Context for 'APU' is selected.
+20:10:36 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+20:10:36 INFO  : 'configparams force-mem-access 1' command is executed.
+20:10:36 INFO  : Context for 'APU' is selected.
+20:10:36 INFO  : 'stop' command is executed.
+20:10:41 INFO  : 'ps7_init' command is executed.
+20:10:41 INFO  : 'ps7_post_config' command is executed.
+20:10:41 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:10:41 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+20:10:41 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:10:42 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:10:42 INFO  : 'configparams force-mem-access 0' command is executed.
+20:10:42 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:10:42 INFO  : Memory regions updated for context APU
+20:10:42 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:10:42 INFO  : 'con' command is executed.
+20:10:42 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+20:10:42 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+20:12:36 INFO  : Disconnected from the channel tcfchan#1.
+20:13:51 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+20:13:55 INFO  : XSCT server has started successfully.
+20:13:56 INFO  : Successfully done setting XSCT server connection channel  
+20:13:56 INFO  : Successfully done setting SDK workspace  
+20:14:06 INFO  : Registering command handlers for SDK TCF services
+20:14:06 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+20:14:08 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+20:14:08 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796683938161,  Project:1796684272006
+20:14:08 INFO  : The hardware specification for project 'system_wrapper_hw_platform_1' is different from C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+20:14:09 INFO  : Copied contents of C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf into \system_wrapper_hw_platform_1\system.hdf.
+20:14:17 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+20:14:22 INFO  : 
+20:14:24 INFO  : Updating hardware inferred compiler options for TestApp.
+20:14:24 INFO  : Clearing existing target manager status.
+20:14:24 INFO  : Closing and re-opening the MSS file of ther project standalone_bsp_0
+20:14:27 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+20:14:33 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+20:15:29 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:15:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:15:31 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+20:16:31 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:16:31 INFO  : 'fpga -state' command is executed.
+20:16:31 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:16:31 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+20:16:33 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+20:16:33 INFO  : 'jtag frequency' command is executed.
+20:16:33 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+20:16:33 INFO  : Context for 'APU' is selected.
+20:16:34 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+20:16:34 INFO  : 'configparams force-mem-access 1' command is executed.
+20:16:34 INFO  : Context for 'APU' is selected.
+20:16:34 INFO  : 'stop' command is executed.
+20:17:33 INFO  : 'ps7_init' command is executed.
+20:17:35 INFO  : 'ps7_post_config' command is executed.
+20:17:35 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:17:35 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+20:17:35 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:17:37 ERROR : Memory write error at 0x100000. Cannot flush CPU cache. APB AP transaction error, DAP status 0xF0000021
+20:17:37 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+----------------End of Script----------------
+
+20:19:12 ERROR : (XSDB Server)Cannot reset APU. APB AP transaction error, DAP status 0xF0000021
+
+20:20:47 ERROR : (XSDB Server)Invalid reset type
+
+20:21:10 ERROR : (XSDB Server)Cannot reset APU. APB AP transaction error, DAP status 0xF0000021
+
+20:22:07 ERROR : (XSDB Server)invalid command name "rt"
+
+20:22:13 ERROR : (XSDB Server)por not supported for target
+
+20:23:45 ERROR : (XSDB Server)Cannot reset APU. APB AP transaction error, DAP status 0xF0000021
+
+20:24:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:24:26 INFO  : 'fpga -state' command is executed.
+20:24:26 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:24:26 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+20:24:29 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+20:24:29 INFO  : 'jtag frequency' command is executed.
+20:24:29 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+20:24:29 INFO  : Context for 'APU' is selected.
+20:24:29 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+20:24:29 INFO  : 'configparams force-mem-access 1' command is executed.
+20:24:29 INFO  : Context for 'APU' is selected.
+20:24:29 INFO  : 'stop' command is executed.
+20:24:34 INFO  : 'ps7_init' command is executed.
+20:24:34 INFO  : 'ps7_post_config' command is executed.
+20:24:34 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:24:34 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+20:24:34 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+20:25:25 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:25:26 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:25:27 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+20:25:39 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:25:45 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+20:25:45 INFO  : 'fpga -state' command is executed.
+20:25:45 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+20:25:45 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+20:25:50 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+20:25:50 INFO  : 'jtag frequency' command is executed.
+20:25:50 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+20:25:50 INFO  : Context for 'APU' is selected.
+20:25:50 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+20:25:50 INFO  : 'configparams force-mem-access 1' command is executed.
+20:25:50 INFO  : Context for 'APU' is selected.
+20:25:50 INFO  : 'stop' command is executed.
+20:25:55 INFO  : 'ps7_init' command is executed.
+20:25:55 INFO  : 'ps7_post_config' command is executed.
+20:25:55 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:25:55 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+20:25:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+20:39:03 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+20:39:07 INFO  : XSCT server has started successfully.
+20:39:08 INFO  : Successfully done setting XSCT server connection channel  
+20:39:08 INFO  : Successfully done setting SDK workspace  
+20:39:21 INFO  : Registering command handlers for SDK TCF services
+20:39:21 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+20:39:22 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+21:02:20 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+21:02:24 INFO  : XSCT server has started successfully.
+21:02:25 INFO  : Successfully done setting XSCT server connection channel  
+21:02:25 INFO  : Successfully done setting SDK workspace  
+21:02:40 INFO  : Registering command handlers for SDK TCF services
+21:02:40 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+21:02:42 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+21:08:32 ERROR : (XSDB Server)Cannot reset APU. APB AP transaction error, DAP status 0xF0000021
+
+21:11:03 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+21:11:04 INFO  : 'fpga -state' command is executed.
+21:11:04 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+21:11:04 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+21:11:17 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+21:11:17 INFO  : 'jtag frequency' command is executed.
+21:11:17 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+21:11:17 INFO  : Context for 'APU' is selected.
+21:11:17 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+21:11:17 INFO  : 'configparams force-mem-access 1' command is executed.
+21:11:17 INFO  : Context for 'APU' is selected.
+21:11:17 INFO  : 'stop' command is executed.
+21:11:22 INFO  : 'ps7_init' command is executed.
+21:11:22 INFO  : 'ps7_post_config' command is executed.
+21:11:22 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:11:22 ERROR : Cannot reset ARM Cortex-A9 MPCore #0. APB AP transaction error, DAP status 0xF0000021
+21:11:22 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+----------------End of Script----------------
+
+08:32:46 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+08:32:53 INFO  : XSCT server has started successfully.
+08:32:53 INFO  : Successfully done setting XSCT server connection channel  
+08:33:05 INFO  : Successfully done setting SDK workspace  
+08:33:29 INFO  : Registering command handlers for SDK TCF services
+08:33:29 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+08:33:32 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+08:33:51 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+08:34:03 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+08:34:03 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+08:34:05 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+08:34:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+08:34:40 INFO  : 'fpga -state' command is executed.
+08:34:40 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+08:34:41 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+08:35:10 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+08:35:10 INFO  : 'jtag frequency' command is executed.
+08:35:12 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+08:35:12 INFO  : Context for 'APU' is selected.
+08:35:12 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+08:35:12 INFO  : 'configparams force-mem-access 1' command is executed.
+08:35:12 INFO  : Context for 'APU' is selected.
+08:35:12 INFO  : 'stop' command is executed.
+08:35:17 INFO  : 'ps7_init' command is executed.
+08:35:17 INFO  : 'ps7_post_config' command is executed.
+08:35:17 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:35:17 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+08:35:17 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:35:17 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+08:35:17 INFO  : 'configparams force-mem-access 0' command is executed.
+08:35:18 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+08:35:19 INFO  : Memory regions updated for context APU
+08:35:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:35:19 INFO  : 'con' command is executed.
+08:35:19 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+08:35:19 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+08:54:40 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796990044616,  Project:1796683938161
+08:54:40 INFO  : Project system_wrapper_hw_platform_1's source hardware specification located at C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf is now different from the local copy.
+		 The local copy will be replaced with the source specification and your workspace will be updated.
+08:54:58 INFO  : Copied contents of C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf into \system_wrapper_hw_platform_1\system.hdf.
+08:55:05 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+08:55:18 INFO  : 
+08:55:19 INFO  : Updating hardware inferred compiler options for TestApp.
+08:55:19 INFO  : Clearing existing target manager status.
+08:55:19 INFO  : Closing and re-opening the MSS file of ther project standalone_bsp_0
+08:55:23 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+08:55:30 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+08:56:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+08:56:48 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+08:56:49 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+08:57:07 INFO  : Disconnected from the channel tcfchan#1.
+08:57:09 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+08:57:09 INFO  : 'fpga -state' command is executed.
+08:57:09 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+08:57:09 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+08:57:14 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+08:57:14 INFO  : 'jtag frequency' command is executed.
+08:57:14 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+08:57:14 INFO  : Context for 'APU' is selected.
+08:57:14 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+08:57:14 INFO  : 'configparams force-mem-access 1' command is executed.
+08:57:14 INFO  : Context for 'APU' is selected.
+08:57:14 INFO  : 'stop' command is executed.
+08:57:19 INFO  : 'ps7_init' command is executed.
+08:57:19 INFO  : 'ps7_post_config' command is executed.
+08:57:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:57:19 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+08:57:20 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:57:20 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+08:57:20 INFO  : 'configparams force-mem-access 0' command is executed.
+08:57:20 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+08:57:20 INFO  : Memory regions updated for context APU
+08:57:20 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+08:57:20 INFO  : 'con' command is executed.
+08:57:20 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+08:57:20 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+09:10:17 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796990997862,  Project:1796990044616
+09:10:17 INFO  : Project system_wrapper_hw_platform_1's source hardware specification located at C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf is now different from the local copy.
+		 The local copy will be replaced with the source specification and your workspace will be updated.
+09:10:22 INFO  : Copied contents of C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf into \system_wrapper_hw_platform_1\system.hdf.
+09:10:29 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+09:10:34 INFO  : 
+09:10:35 INFO  : Updating hardware inferred compiler options for TestApp.
+09:10:35 INFO  : Clearing existing target manager status.
+09:10:35 INFO  : Closing and re-opening the MSS file of ther project standalone_bsp_0
+09:10:36 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+09:10:39 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+09:11:29 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:11:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+09:11:31 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+09:11:45 INFO  : Disconnected from the channel tcfchan#2.
+09:11:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+09:11:47 INFO  : 'fpga -state' command is executed.
+09:11:47 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:11:47 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:11:52 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+09:11:52 INFO  : 'jtag frequency' command is executed.
+09:11:52 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:11:52 INFO  : Context for 'APU' is selected.
+09:11:52 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+09:11:52 INFO  : 'configparams force-mem-access 1' command is executed.
+09:11:52 INFO  : Context for 'APU' is selected.
+09:11:52 INFO  : 'stop' command is executed.
+09:11:57 INFO  : 'ps7_init' command is executed.
+09:11:57 INFO  : 'ps7_post_config' command is executed.
+09:11:57 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+09:11:58 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+09:11:58 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+09:11:58 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+09:11:58 INFO  : 'configparams force-mem-access 0' command is executed.
+09:11:58 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+09:11:58 INFO  : Memory regions updated for context APU
+09:11:58 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+09:11:59 INFO  : 'con' command is executed.
+09:11:59 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+con
+----------------End of Script----------------
+
+09:11:59 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+09:16:35 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:16:41 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:16:42 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:16:43 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+09:16:53 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:17:05 INFO  : Disconnected from the channel tcfchan#3.
+09:17:06 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:17:06 INFO  : 'fpga -state' command is executed.
+09:17:06 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:17:06 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+09:17:08 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+09:17:08 INFO  : 'jtag frequency' command is executed.
+09:17:08 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+09:17:09 INFO  : Context for 'APU' is selected.
+09:17:09 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+09:17:09 INFO  : 'configparams force-mem-access 1' command is executed.
+09:17:09 INFO  : Context for 'APU' is selected.
+09:17:09 INFO  : 'stop' command is executed.
+09:18:23 INFO  : 'ps7_init' command is executed.
+09:18:25 INFO  : 'ps7_post_config' command is executed.
+09:18:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+09:18:25 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+09:18:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+09:18:27 ERROR : Memory write error at 0x100000. AP transaction timeout
+09:18:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+----------------End of Script----------------
+
+09:21:40 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+09:21:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+09:21:42 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:01:34 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1796994070847,  Project:1796990997862
+10:01:34 INFO  : Project system_wrapper_hw_platform_1's source hardware specification located at C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf is now different from the local copy.
+		 The local copy will be replaced with the source specification and your workspace will be updated.
+10:02:04 INFO  : Copied contents of C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf into \system_wrapper_hw_platform_1\system.hdf.
+10:02:11 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+10:02:17 INFO  : 
+10:02:18 INFO  : Updating hardware inferred compiler options for TestApp.
+10:02:18 INFO  : Clearing existing target manager status.
+10:02:18 INFO  : Closing and re-opening the MSS file of ther project standalone_bsp_0
+10:02:19 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+10:02:23 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+10:03:28 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:03:28 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:03:30 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:03:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:03:40 INFO  : 'fpga -state' command is executed.
+10:03:40 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:03:41 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:03:54 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+10:03:54 INFO  : 'jtag frequency' command is executed.
+10:03:54 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:03:54 INFO  : Context for 'APU' is selected.
+10:03:54 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:03:54 INFO  : 'configparams force-mem-access 1' command is executed.
+10:03:54 INFO  : Context for 'APU' is selected.
+10:03:54 INFO  : 'stop' command is executed.
+10:03:55 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:03:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+10:05:11 ERROR : (XSDB Server)Cannot reset APU. APB AP transaction error, DAP status 0xF0000021
+
+10:05:19 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:05:24 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:05:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+10:05:26 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:05:40 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:05:51 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+10:05:51 INFO  : 'fpga -state' command is executed.
+10:05:51 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:05:51 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:05:53 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+10:05:53 INFO  : 'jtag frequency' command is executed.
+10:05:53 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:05:53 INFO  : Context for 'APU' is selected.
+10:05:54 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:05:54 INFO  : 'configparams force-mem-access 1' command is executed.
+10:05:54 INFO  : Context for 'APU' is selected.
+10:05:54 INFO  : 'stop' command is executed.
+10:05:54 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:05:54 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+10:06:32 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:06:41 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:06:41 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:06:42 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:06:53 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:07:00 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:07:00 INFO  : 'fpga -state' command is executed.
+10:07:00 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:07:00 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:07:02 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+10:07:02 INFO  : 'jtag frequency' command is executed.
+10:07:02 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:07:03 INFO  : Context for 'APU' is selected.
+10:07:03 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:07:03 INFO  : 'configparams force-mem-access 1' command is executed.
+10:07:03 INFO  : Context for 'APU' is selected.
+10:07:03 INFO  : 'stop' command is executed.
+10:07:03 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:07:03 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+10:12:00 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:12:00 INFO  : 'fpga -state' command is executed.
+10:12:00 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:12:00 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:12:03 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+10:12:03 INFO  : 'jtag frequency' command is executed.
+10:12:03 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:12:03 INFO  : Context for 'APU' is selected.
+10:12:03 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:12:03 INFO  : 'configparams force-mem-access 1' command is executed.
+10:12:03 INFO  : Context for 'APU' is selected.
+10:12:03 INFO  : 'stop' command is executed.
+10:12:03 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:12:03 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+10:13:14 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:13:14 INFO  : 'fpga -state' command is executed.
+10:13:14 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:13:14 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:13:17 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+10:13:17 INFO  : 'jtag frequency' command is executed.
+10:13:17 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:13:17 INFO  : Context for 'APU' is selected.
+10:13:17 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:13:17 INFO  : 'configparams force-mem-access 1' command is executed.
+10:13:17 INFO  : Context for 'APU' is selected.
+10:13:17 INFO  : 'stop' command is executed.
+10:13:17 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:13:17 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+10:16:54 INFO  : Registering command handlers for SDK TCF services
+10:16:54 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+10:17:00 INFO  : XSCT server has started successfully.
+10:17:01 INFO  : Successfully done setting XSCT server connection channel  
+10:17:01 INFO  : Successfully done setting SDK workspace  
+10:17:01 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+10:17:01 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+10:19:12 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:19:12 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:19:14 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:20:51 INFO  : Registering command handlers for SDK TCF services
+10:20:53 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\temp_xsdb_launch_script.tcl
+10:21:02 INFO  : XSCT server has started successfully.
+10:21:03 INFO  : Successfully done setting XSCT server connection channel  
+10:21:03 INFO  : Processing command line option -hwspec C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper.hdf.
+10:21:03 INFO  : Successfully done setting SDK workspace  
+10:21:03 INFO  : Checking for hwspec changes in the project system_wrapper_hw_platform_1.
+10:28:06 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:28:11 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:28:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:28:13 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+10:29:15 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA" && level==0} -index 1' command is executed.
+10:29:15 INFO  : 'fpga -state' command is executed.
+10:29:15 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+10:29:15 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+10:29:20 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C81CA' is selected.
+10:29:20 INFO  : 'jtag frequency' command is executed.
+10:29:21 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+10:29:21 INFO  : Context for 'APU' is selected.
+10:29:21 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+10:29:21 INFO  : 'configparams force-mem-access 1' command is executed.
+10:29:21 INFO  : Context for 'APU' is selected.
+10:29:21 INFO  : 'stop' command is executed.
+10:29:21 ERROR : Memory read error at 0xF8007080. AHB AP transaction error, DAP status 0xF0000021
+10:29:21 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C81CA"} -index 0
+stop
+ps7_init
+----------------End of Script----------------
+
+11:00:48 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+11:00:49 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+11:00:50 INFO  : FPGA configured successfully with bitstream "C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+11:00:59 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA" && level==0} -index 1' command is executed.
+11:00:59 INFO  : 'fpga -state' command is executed.
+11:00:59 INFO  : Connected to target on host 'lseserver.ddns.net' and port '3121'.
+11:00:59 WARN  : SDK version '2018.3' doesn't match hw_server version '2025.2'. Some debug features may not work.
+11:01:01 INFO  : Jtag cable 'Digilent Arty Z7 003017A4C8ABA' is selected.
+11:01:01 INFO  : 'jtag frequency' command is executed.
+11:01:01 INFO  : Sourcing of 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl' is done.
+11:01:01 INFO  : Context for 'APU' is selected.
+11:01:02 INFO  : Hardware design information is loaded from 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf'.
+11:01:02 INFO  : 'configparams force-mem-access 1' command is executed.
+11:01:02 INFO  : Context for 'APU' is selected.
+11:01:02 INFO  : 'stop' command is executed.
+11:01:07 INFO  : 'ps7_init' command is executed.
+11:01:07 INFO  : 'ps7_post_config' command is executed.
+11:01:07 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:01:07 INFO  : Processor reset is completed for 'ps7_cortexa9_0'.
+11:01:07 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:01:07 INFO  : The application 'C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf' is downloaded to processor 'ps7_cortexa9_0'.
+11:01:08 INFO  : 'configparams force-mem-access 0' command is executed.
+11:01:08 INFO  : ----------------XSDB Script----------------
+connect -url tcp:lseserver.ddns.net:3121
+source C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/ps7_init.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA"} -index 0
+loadhw -hw C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/system_wrapper_hw_platform_1/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA"} -index 0
+stop
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA"} -index 0
+dow C:/Users/Hikar/OneDrive/Documents/UBA/tallersistemasdigitales/Lab02PS/Lab02PS.sdk/TestApp/Debug/TestApp.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+11:01:08 INFO  : Memory regions updated for context APU
+11:01:08 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+11:01:08 INFO  : 'con' command is executed.
+11:01:08 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017A4C8ABA"} -index 0
+con
+----------------End of Script----------------
+
+11:01:08 INFO  : Launch script is exported to file 'C:\Users\Hikar\OneDrive\Documents\UBA\tallersistemasdigitales\Lab02PS\Lab02PS.sdk\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_testapp.elf_on_remote.tcl'
+11:07:18 INFO  : Disconnected from the channel tcfchan#1.

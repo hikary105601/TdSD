@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x8E5BE8C5CDF6BF9A",
+      "boundary_crc": "0xCC6CFA5388F382DE",
       "device": "xc7z010clg400-1",
       "name": "system",
       "synth_flow_mode": "Hierarchical",
@@ -22,7 +22,8 @@
       },
       "rst_ps7_0_100M": "",
       "buttons": "",
-      "Leds": ""
+      "Leds": "",
+      "vio_0": ""
     },
     "interface_ports": {
       "DDR": {
@@ -1529,6 +1530,12 @@
           }
         },
         "interface_nets": {
+          "m01_couplers_to_ps7_0_axi_periph": {
+            "interface_ports": [
+              "M01_AXI",
+              "m01_couplers/M_AXI"
+            ]
+          },
           "ps7_0_axi_periph_to_s00_couplers": {
             "interface_ports": [
               "S00_AXI",
@@ -1541,22 +1548,16 @@
               "xbar/S00_AXI"
             ]
           },
+          "m02_couplers_to_ps7_0_axi_periph": {
+            "interface_ports": [
+              "M02_AXI",
+              "m02_couplers/M_AXI"
+            ]
+          },
           "xbar_to_m00_couplers": {
             "interface_ports": [
               "xbar/M00_AXI",
               "m00_couplers/S_AXI"
-            ]
-          },
-          "m01_couplers_to_ps7_0_axi_periph": {
-            "interface_ports": [
-              "M01_AXI",
-              "m01_couplers/M_AXI"
-            ]
-          },
-          "xbar_to_m01_couplers": {
-            "interface_ports": [
-              "xbar/M01_AXI",
-              "m01_couplers/S_AXI"
             ]
           },
           "m00_couplers_to_ps7_0_axi_periph": {
@@ -1565,16 +1566,16 @@
               "m00_couplers/M_AXI"
             ]
           },
-          "m02_couplers_to_ps7_0_axi_periph": {
-            "interface_ports": [
-              "M02_AXI",
-              "m02_couplers/M_AXI"
-            ]
-          },
           "xbar_to_m02_couplers": {
             "interface_ports": [
               "xbar/M02_AXI",
               "m02_couplers/S_AXI"
+            ]
+          },
+          "xbar_to_m01_couplers": {
+            "interface_ports": [
+              "xbar/M01_AXI",
+              "m01_couplers/S_AXI"
             ]
           }
         },
@@ -1626,20 +1627,53 @@
         "vlnv": "xilinx.com:ip:axi_gpio:2.0",
         "xci_name": "system_axi_gpio_0_2",
         "parameters": {
+          "C_ALL_OUTPUTS": {
+            "value": "1"
+          },
+          "C_GPIO_WIDTH": {
+            "value": "6"
+          },
           "GPIO_BOARD_INTERFACE": {
-            "value": "leds_4bits"
+            "value": "Custom"
           },
           "USE_BOARD_FLOW": {
             "value": "true"
           }
         }
+      },
+      "vio_0": {
+        "vlnv": "xilinx.com:ip:vio:3.0",
+        "xci_name": "system_vio_0_0",
+        "parameters": {
+          "C_EN_PROBE_IN_ACTIVITY": {
+            "value": "0"
+          },
+          "C_NUM_PROBE_IN": {
+            "value": "1"
+          },
+          "C_NUM_PROBE_OUT": {
+            "value": "2"
+          },
+          "C_PROBE_OUT0_WIDTH": {
+            "value": "2"
+          },
+          "C_PROBE_OUT1_WIDTH": {
+            "value": "4"
+          }
+        }
       }
     },
     "interface_nets": {
-      "processing_system7_0_FIXED_IO": {
+      "ps7_0_axi_periph_M01_AXI": {
         "interface_ports": [
-          "FIXED_IO",
-          "processing_system7_0/FIXED_IO"
+          "buttons/S_AXI",
+          "ps7_0_axi_periph/M01_AXI"
+        ]
+      },
+      "ps7_0_axi_periph_M02_AXI": {
+        "interface_ports": [
+          "Leds/S_AXI",
+          "ps7_0_axi_periph/M02_AXI"
         ]
       },
       "processing_system7_0_DDR": {
@@ -1648,16 +1682,22 @@
           "processing_system7_0/DDR"
         ]
       },
-      "ps7_0_axi_periph_M00_AXI": {
-        "interface_ports": [
-          "ps7_0_axi_periph/M00_AXI",
-          "Switches/S_AXI"
-        ]
-      },
       "processing_system7_0_M_AXI_GP0": {
         "interface_ports": [
           "processing_system7_0/M_AXI_GP0",
           "ps7_0_axi_periph/S00_AXI"
+        ]
+      },
+      "processing_system7_0_FIXED_IO": {
+        "interface_ports": [
+          "FIXED_IO",
+          "processing_system7_0/FIXED_IO"
+        ]
+      },
+      "ps7_0_axi_periph_M00_AXI": {
+        "interface_ports": [
+          "ps7_0_axi_periph/M00_AXI",
+          "Switches/S_AXI"
         ]
       },
       "buttons_GPIO": {
@@ -1677,18 +1717,6 @@
           "leds",
           "Leds/GPIO"
         ]
-      },
-      "ps7_0_axi_periph_M02_AXI": {
-        "interface_ports": [
-          "Leds/S_AXI",
-          "ps7_0_axi_periph/M02_AXI"
-        ]
-      },
-      "ps7_0_axi_periph_M01_AXI": {
-        "interface_ports": [
-          "buttons/S_AXI",
-          "ps7_0_axi_periph/M01_AXI"
-        ]
       }
     },
     "nets": {
@@ -1704,7 +1732,8 @@
           "buttons/s_axi_aclk",
           "ps7_0_axi_periph/M01_ACLK",
           "Leds/s_axi_aclk",
-          "ps7_0_axi_periph/M02_ACLK"
+          "ps7_0_axi_periph/M02_ACLK",
+          "vio_0/clk"
         ]
       },
       "processing_system7_0_FCLK_RESET0_N": {
@@ -1724,6 +1753,24 @@
           "ps7_0_axi_periph/M01_ARESETN",
           "Leds/s_axi_aresetn",
           "ps7_0_axi_periph/M02_ARESETN"
+        ]
+      },
+      "vio_0_probe_out0": {
+        "ports": [
+          "vio_0/probe_out0",
+          "Switches/gpio_io_i"
+        ]
+      },
+      "vio_0_probe_out1": {
+        "ports": [
+          "vio_0/probe_out1",
+          "buttons/gpio_io_i"
+        ]
+      },
+      "Leds_gpio_io_o": {
+        "ports": [
+          "Leds/gpio_io_o",
+          "vio_0/probe_in0"
         ]
       }
     },
